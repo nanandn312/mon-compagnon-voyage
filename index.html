@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#edf5f8">
+<meta name="theme-color" content="#f7e8ec">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Mon compagnon voyage">
@@ -11,11 +11,11 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>Voyager avec ton enfant sans perdre la tête — Le compagnon de voyage</title>
 <style>
-:root{--bg:#edf5f8;--paper:#fff;--ink:#20384b;--muted:#617789;--teal:#287f86;--gold:#efbd63;--line:#d9e5e9;--soft:#e8f2f1;--rose:#fbf0ed;--shadow:0 10px 30px rgba(32,56,75,.06)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{--bg:#fbf3f4;--paper:#fffdfd;--ink:#49383d;--muted:#806d73;--teal:#b97888;--gold:#d8a9a0;--line:#eedde1;--soft:#f8e9ed;--rose:#f9e8eb;--shadow:0 12px 32px rgba(125,78,91,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:linear-gradient(180deg,#f8e9ed 0,#fbf3f4 420px,var(--bg) 100%);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:820px;margin:auto;padding:20px 17px 70px}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.16;letter-spacing:-.025em}h1{font-size:clamp(2.5rem,9vw,4.2rem);margin:8px 0 14px}h2{font-size:clamp(1.65rem,5vw,2.1rem);margin:0 0 12px}h3{font-size:1.2rem;margin:22px 0 7px}p{margin:10px 0}.eyebrow{color:var(--teal);font-size:.77rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
-header{padding:48px 8px 30px}.lead{font-size:1.14rem;max-width:650px;color:var(--muted)}.pill{display:inline-block;background:#fff0d2;color:#76521c;border-radius:99px;padding:5px 13px;font-weight:750;font-size:.84rem;margin-top:12px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.16;letter-spacing:-.025em}h1{font-size:clamp(2.5rem,9vw,4.2rem);margin:8px 0 14px}h2{font-size:clamp(1.65rem,5vw,2.1rem);margin:0 0 12px}h3{font-size:1.2rem;margin:22px 0 7px}p{margin:10px 0}.eyebrow{color:#a86576;font-size:.77rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+header{padding:34px 8px 30px}.lead{font-size:1.14rem;max-width:650px;color:var(--muted)}.pill{display:inline-block;background:#f3dce2;color:#885363;border-radius:99px;padding:5px 13px;font-weight:750;font-size:.84rem;margin-top:12px}
 .hero-note{margin-top:24px;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);font-family:Georgia,serif;font-size:1.15rem}
 nav,.card,.panel,.callout,.profile,.checklist{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;margin:15px 0}
 nav{box-shadow:var(--shadow)}nav strong{display:block;margin-bottom:5px}nav a{display:block;padding:8px 0;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}nav a:last-child{border:0}nav b{color:var(--teal)}
@@ -23,26 +23,53 @@ section{padding-top:36px}.muted,.small{color:var(--muted)}.small{font-size:.9rem
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}.card{margin:0;box-shadow:none}.card h3{margin-top:2px}
 ul,ol{padding-left:22px}li{padding:3px 0}
 label{display:block;font-weight:700;margin:11px 0 5px}input[type=text],input[type=time],input[type=number],select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:#fff;color:#20384b;font:inherit}
-input[type=checkbox]{width:20px;height:20px;accent-color:var(--teal);margin:3px 0 0;flex:none}
-button{border:0;border-radius:99px;background:var(--teal);color:white;padding:12px 18px;font:inherit;font-weight:750;cursor:pointer;margin-top:12px}button.secondary{background:#edf3f5;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.profile{box-shadow:var(--shadow)}.profile h3{margin-top:0}.result{background:#f5faf9;border:1px solid var(--line);border-radius:15px;padding:16px;margin-top:16px}.result h3{margin:0 0 8px}.timeline-item{padding:12px 0;border-bottom:1px solid var(--line)}.timeline-item:last-child{border:0}.timeline-item b{color:var(--teal)}
+input[type=checkbox]{width:20px;height:20px;accent-color:#b97888;margin:3px 0 0;flex:none}
+button{border:0;border-radius:99px;background:#b97888;color:white;padding:12px 18px;font:inherit;font-weight:750;cursor:pointer;margin-top:12px}button.secondary{background:#edf3f5;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.profile{box-shadow:var(--shadow)}.profile h3{margin-top:0}.result{background:#fff7f8;border:1px solid var(--line);border-radius:15px;padding:16px;margin-top:16px}.result h3{margin:0 0 8px}.timeline-item{padding:12px 0;border-bottom:1px solid var(--line)}.timeline-item:last-child{border:0}.timeline-item b{color:#a86576}
 .checklist label{display:flex;gap:11px;align-items:flex-start;font-weight:450;padding:8px 0;border-bottom:1px solid var(--line);margin:0}.checklist label:last-child{border:0}
-.progress{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:12px}.progress span{display:block;height:100%;width:0;background:var(--teal);transition:width .2s}
+.progress{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:12px}.progress span{display:block;height:100%;width:0;background:#c98d9b;transition:width .2s}
+#ageDetails label{font-size:.95rem;margin-top:12px}#ageDetails select{margin-bottom:5px}
 .tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:3px 9px;font-size:.78rem;color:var(--muted);margin:3px 4px 3px 0}
 details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin:10px 0}summary{font-weight:750;cursor:pointer}
 footer{padding:34px 8px 10px;color:var(--muted)}footer a{color:var(--teal)}
-@media(max-width:560px){.two{grid-template-columns:1fr}main{padding-left:14px;padding-right:14px}.card,.panel,.profile,.checklist,nav{padding:15px}}
-@media(prefers-color-scheme:dark){:root{--bg:#122333;--paper:#1c3447;--ink:#edf5fa;--muted:#b1c3cf;--teal:#72c5c5;--line:#365064;--soft:#243f4c;--rose:#3c3034;--shadow:0 10px 30px rgba(0,0,0,.12)}input[type=text],input[type=time],input[type=number],select,textarea{background:#1c3447;color:#edf5fa}.result{background:#203b47}.hero-note{background:#1c3447}}
+.hero-photo{height:clamp(190px,42vw,330px);position:relative;overflow:hidden;border-radius:28px;margin:0 0 28px;box-shadow:var(--shadow)}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}.hero-photo.hero-fallback{background:linear-gradient(135deg,#e9c5cf,#f9e8ed 55%,#d8a9a0)}.hero-photo.hero-fallback:before{content:"🤱🏻  ✈️";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:4rem;opacity:.8}.image-strip figure.photo-fallback{background:linear-gradient(135deg,#f4dfe5,#fff8f9)}.image-strip figure.photo-fallback:before{content:"♡";display:flex;align-items:center;justify-content:center;height:110px;font-size:2.5rem;color:#b97888}.hero-photo:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(66,38,47,.48))}.hero-photo span{position:absolute;z-index:1;left:20px;bottom:16px;color:white;font-family:Georgia,serif;font-size:clamp(1.15rem,4vw,1.7rem);text-shadow:0 1px 8px #50333b}.image-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 20px}.image-strip figure{margin:0;background:var(--paper);padding:7px;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.image-strip img{width:100%;height:110px;object-fit:cover;border-radius:12px;display:block}.image-strip figcaption{text-align:center;color:var(--muted);font-size:.8rem;padding:5px 0 1px}.card,.panel,.profile,.checklist,nav{border-color:var(--line)}nav{background:rgba(255,253,253,.92)}.hero-note{background:#fff9fa;border-color:#efdce1;color:#614b52}.tip{background:#f8e9ed}.caution{background:#f8e9ed}.tag{border-color:#e8cfd6;color:#8d6873}details{border-color:var(--line);background:var(--paper)}button.secondary{background:#f7e9ed;color:#76505d;border-color:#ead4da}.result{border-color:#efdce1}.progress{background:#efdee3}
+@media(max-width:560px){.image-strip img{height:86px}.two{grid-template-columns:1fr}main{padding-left:14px;padding-right:14px}.card,.panel,.profile,.checklist,nav{padding:15px}}
+/* Palette rose poudré conservée dans les réglages clair et sombre. */
+
+/* Personnalisation par âge : cartes tactiles, lisibles sur mobile */
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.age-picker-wrap{grid-column:1/-1}.age-picker{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:8px 0 14px}
+.age-choice{margin:0;padding:10px 4px 9px;border:1px solid #ead2d9;background:#fff9fa;color:#76515e;border-radius:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-size:.78rem;line-height:1.2;min-height:82px;box-shadow:none}
+.age-choice .age-emoji{font-size:1.45rem}.age-choice.is-active{background:#e9c5cf;border:2px solid #b97888;color:#573d46;box-shadow:0 5px 16px rgba(160,102,120,.13)}
+#ageDetails{background:#fff7f8;border:1px solid #ecd7dd;border-radius:18px;padding:16px;margin-top:14px}
+#ageDetails .age-detail-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+#ageDetails .age-detail-photo{width:76px;height:76px;flex:0 0 76px;border-radius:15px;object-fit:cover;background:#f1dce2}
+#ageDetails .age-field{padding:10px 0;border-top:1px solid #f0dfe4;margin-top:8px}
+#ageDetails .age-field label{margin:0 0 6px;color:#805867;font-weight:750}
+#ageDetails select{background:white;border-color:#e7cdd5;color:#5b454d;border-radius:12px;padding:12px;width:100%;font:inherit}
+#ageDetails .age-hint{font-size:.88rem;color:#806d73;margin:2px 0 8px}
+#profileResult{scroll-margin-top:16px}
+#build{background:#b97888;box-shadow:0 7px 18px rgba(185,120,136,.22);width:100%;padding:15px 20px}
+.photo-card{border-radius:17px;overflow:hidden;background:#f5e4e9;border:1px solid #eedde1}
+.photo-card img{width:100%;height:130px;object-fit:cover;display:block}
+.photo-card .photo-caption{padding:8px 10px;color:#76515e;font-size:.85rem}
+.image-fallback{display:none;min-height:110px;align-items:center;justify-content:center;background:linear-gradient(135deg,#f5e1e7,#fff8f9);color:#9d7180;font-size:2rem}
+.photo-card img:not([src]),.photo-card img[src=""]{display:none}
+@media(max-width:560px){.age-picker{grid-template-columns:repeat(3,minmax(0,1fr))}.age-choice{min-height:75px}.photo-card img{height:105px}}
+
 </style>
 </head>
 <body><main>
 <header id="top">
+<div class="hero-photo"><img src="https://images.pexels.com/photos/3662667/pexels-photo-3662667.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Un moment tendre entre une maman et son enfant" onerror="this.style.display='none';this.parentElement.classList.add('hero-fallback')"><span>Voyager ensemble, tout simplement</span></div>
 <div class="eyebrow">Le compagnon de voyage des petits et de leurs parents</div>
 <h1>Voyager avec ton enfant sans perdre la tête</h1>
 <p class="lead">Un guide tout doux, concret et personnalisable pour préparer le départ, vivre le vol à votre rythme et traverser les petits imprévus. Les conseils d’une ancienne hôtesse de l’air et d’une maman.</p>
 <span class="pill">De la naissance à 5 ans · 18 ans en cabine</span>
 <div class="hero-note">« Je ne vais pas te promettre un vol parfait. Je vais simplement partager avec toi ce qui m’a aidée, en cabine et comme maman, pour que tu partes avec quelques repères… et un peu plus de sérénité. »</div>
 </header>
+
+<div class="image-strip" aria-label="Quelques essentiels de voyage"><figure><img src="https://images.pexels.com/photos/3933274/pexels-photo-3933274.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Bébé au repos" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('photo-fallback')"><figcaption>Les petits moments</figcaption></figure><figure><img src="https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Enfant qui joue" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('photo-fallback')"><figcaption>Les découvertes</figcaption></figure><figure><img src="https://images.pexels.com/photos/3662668/pexels-photo-3662668.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Maman et bébé" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('photo-fallback')"><figcaption>À votre rythme</figcaption></figure></div>
 
 <nav aria-label="Sommaire">
 <strong>Ton voyage, étape par étape</strong>
@@ -64,13 +91,25 @@ footer{padding:34px 8px 10px;color:var(--muted)}footer a{color:var(--teal)}
 <div class="profile">
 <div class="two">
 <div><label for="childName">Le prénom de ton enfant (facultatif)</label><input id="childName" type="text" placeholder="Son petit prénom"></div>
-<div><label for="age">Son âge</label><select id="age"><option value="newborn">0 à 3 mois</option><option value="baby">4 à 11 mois</option><option value="toddler" selected>12 à 23 mois</option><option value="young">2 à 3 ans</option><option value="preschool">4 à 5 ans</option></select></div>
+<div class="age-picker-wrap"><label>Quel âge a ton enfant ?</label>
+<div class="age-picker" role="group" aria-label="Choisir l’âge de l’enfant">
+<button type="button" class="age-choice" data-age="newborn"><span class="age-emoji">👶🏻</span><span>0 à 3 mois</span></button>
+<button type="button" class="age-choice" data-age="baby"><span class="age-emoji">🍼</span><span>4 à 11 mois</span></button>
+<button type="button" class="age-choice is-active" data-age="toddler"><span class="age-emoji">🧸</span><span>12 à 23 mois</span></button>
+<button type="button" class="age-choice" data-age="young"><span class="age-emoji">🧒🏻</span><span>2 à 3 ans</span></button>
+<button type="button" class="age-choice" data-age="preschool"><span class="age-emoji">🎒</span><span>4 à 5 ans</span></button>
+</div>
+<select id="age" class="visually-hidden" aria-label="Âge de l’enfant"><option value="newborn">0 à 3 mois</option><option value="baby">4 à 11 mois</option><option value="toddler" selected>12 à 23 mois</option><option value="young">2 à 3 ans</option><option value="preschool">4 à 5 ans</option></select></div>
 <div><label for="departure">Heure de décollage</label><input id="departure" type="time" value="09:00"></div>
 <div><label for="duration">Durée prévue du vol</label><select id="duration"><option value="1.5">Moins de 2 heures</option><option value="4">2 à 5 heures</option><option value="7" selected>5 à 8 heures</option><option value="10">8 à 11 heures</option><option value="13">Plus de 11 heures</option></select></div>
 <div><label for="lastSleep">Son dernier sommeil avant le vol</label><select id="lastSleep"><option value="good">Il a bien dormi</option><option value="nap">Il a déjà fait sa sieste</option><option value="short">Il a peu dormi</option><option value="none">Il n’a pas dormi / il est fatigué</option><option value="unknown">Je ne sais pas encore</option></select></div>
 <div><label for="lastMeal">Son dernier repas</label><select id="lastMeal"><option value="before">Il aura mangé avant le départ</option><option value="airport">Il mangera à l’aéroport</option><option value="plane">Il mangera pendant le vol</option><option value="milk">Il prendra son lait / biberon habituel</option><option value="unknown">À décider selon son appétit</option></select></div>
 <div><label for="traveling">Tu voyages…</label><select id="traveling"><option value="with">Avec un autre adulte</option><option value="alone">Seule avec ton enfant</option><option value="two">Seule avec deux enfants ou plus</option></select></div>
 <div><label for="routine">Son rythme habituel</label><select id="routine"><option value="regular">Plutôt régulier</option><option value="flexible">Assez flexible</option><option value="sensitive">Il a besoin de ses repères pour dormir / manger</option></select></div>
+</div>
+<div id="ageDetails" class="tip" aria-live="polite">
+<strong>Quelques repères selon son âge</strong>
+<p class="small">Choisis son âge : les petites questions adaptées apparaîtront ici.</p>
 </div>
 <label for="notes">Un détail important à garder en tête ? (facultatif)</label><textarea id="notes" rows="3" placeholder="Ex. : il n'aime pas les changements, il a besoin de son doudou, il prend encore plusieurs biberons…"></textarea>
 <button type="button" id="build">Créer notre parcours personnalisé</button>
@@ -217,45 +256,69 @@ footer{padding:34px 8px 10px;color:var(--muted)}footer a{color:var(--teal)}
 <script>
 const $=id=>document.getElementById(id);
 const ageLabels={newborn:'0 à 3 mois',baby:'4 à 11 mois',toddler:'12 à 23 mois',young:'2 à 3 ans',preschool:'4 à 5 ans'};
-function getData(){return {name:$('childName').value.trim(),age:$('age').value,departure:$('departure').value||'09:00',duration:Number($('duration').value),sleep:$('lastSleep').value,meal:$('lastMeal').value,traveling:$('traveling').value,routine:$('routine').value,notes:$('notes').value.trim()}}
+function getData(){return {name:$('childName').value.trim(),age:$('age').value,departure:$('departure').value||'09:00',duration:Number($('duration').value),sleep:$('lastSleep').value,meal:$('lastMeal').value,traveling:$('traveling').value,routine:$('routine').value,ageAnswers:Object.fromEntries(['sleepCue','feedingCue','changeCue','foodCue','toiletCue'].filter(id=>$(id)).map(id=>[id,$(id).value])),notes:$('notes').value.trim()}}
+const ageOptions={
+ newborn:{intro:'Pour les tout-petits, on suit surtout les besoins de lait, de sommeil et de change.',fields:[['sleepCue','Sommeil avant le départ',['Il a dormi comme d’habitude','Il a peu dormi','Il est probablement fatigué','Je ne sais pas encore']],['feedingCue','Repas / lait à prévoir',['Son lait habituel','Allaitement selon ses demandes','Un repas est déjà prévu','Je déciderai selon son rythme']],['changeCue','Change',['Prévoir plusieurs couches et un change complet','Prévoir un change supplémentaire','J’ai déjà tout préparé']]]},
+ baby:{intro:'On garde le lait, les repas déjà introduits et les changes faciles à attraper.',fields:[['sleepCue','Sommeil avant le départ',['Il a fait sa sieste','Il fera peut-être une sieste en route','Il a peu dormi','Je ne sais pas encore']],['feedingCue','Alimentation à prévoir',['Lait habituel','Petits pots / purées déjà introduits','Lait et petit pot selon son rythme','Je déciderai selon son appétit']],['changeCue','Change',['Il porte des couches : prévoir plusieurs changes','Prévoir aussi un body et une tenue de rechange','Tout est déjà prêt']]]},
+ toddler:{intro:'À cet âge, on pense aux repas faciles, aux couches ou aux toilettes, et à une tenue de secours.',fields:[['sleepCue','Repos avant le vol',['Il a fait sa sieste','Il n’a pas dormi','Il pourra se reposer pendant le trajet','Je ne sais pas encore']],['foodCue','À manger / grignoter',['Repas ou petit pot habituel','Compote, snack adapté et eau','Repas déjà pris, juste une petite collation','Je déciderai selon son appétit']],['toiletCue','Couches et toilettes',['Il porte encore des couches','Il commence l’apprentissage de la propreté','Il va aux toilettes','Prévoir une tenue de rechange dans tous les cas']]]},
+ young:{intro:'On prévoit de quoi manger, quelques pauses toilettes et une activité simple.',fields:[['sleepCue','Repos avant le vol',['Il a fait sa sieste','Il n’a pas dormi','Il se reposera si besoin','Je ne sais pas encore']],['foodCue','Snacks et repas',['Un repas avant le départ','Petits snacks familiers et eau','Un repas pendant le vol','Un peu de tout selon son appétit']],['toiletCue','Toilettes et change',['Il va aux toilettes seul','Il a besoin qu’on l’accompagne','Il est en apprentissage de la propreté','Prévoir un change complet']]]},
+ preschool:{intro:'On peut le faire participer : toilettes avant l’embarquement, snack et petite activité.',fields:[['sleepCue','Repos avant le vol',['Il a bien dormi','Il a peu dormi','Il pourra se reposer pendant le trajet','Pas de sieste prévue']],['foodCue','Repas et snacks',['Repas avant de partir','Snack familier pour le trajet','Repas prévu pendant le vol','Prévoir une petite réserve en cas de faim']],['toiletCue','Toilettes et autonomie',['Il va aux toilettes seul','Il faut lui rappeler d’y aller','Il a encore besoin d’aide','Prévoir un change de secours']]]}
+};
+function renderAgeOptions(){
+ const cfg=ageOptions[$('age').value];
+ const age=$('age').value;
+ const photoMap={newborn:'https://images.pexels.com/photos/3662667/pexels-photo-3662667.jpeg?auto=compress&cs=tinysrgb&w=600',baby:'https://images.pexels.com/photos/3933274/pexels-photo-3933274.jpeg?auto=compress&cs=tinysrgb&w=600',toddler:'https://images.pexels.com/photos/3662845/pexels-photo-3662845.jpeg?auto=compress&cs=tinysrgb&w=600',young:'https://images.pexels.com/photos/3662668/pexels-photo-3662668.jpeg?auto=compress&cs=tinysrgb&w=600',preschool:'https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=600'};
+ const titles={newborn:'Tout-petit bébé',baby:'Bébé qui découvre',toddler:'Petit explorateur',young:'Jeune aventurier',preschool:'Déjà grand voyageur'};
+ const image=`<img class="age-detail-photo" src="${photoMap[age]}" alt="${titles[age]}" loading="lazy" onerror="this.style.display='none'">`;
+ const fields=cfg.fields.map(([id,label,opts])=>`<div class="age-field"><label for="${id}">${label}</label><select id="${id}">${opts.map(o=>`<option value="${escapeHtml(o)}">${escapeHtml(o)}</option>`).join('')}</select></div>`).join('');
+ $('ageDetails').innerHTML=`<div class="age-detail-head">${image}<div><strong>${titles[age]} · ${ageLabels[age]}</strong><p class="age-hint">${cfg.intro}</p></div></div><p class="small">Choisis simplement ce qui correspond à votre journée. Ces réponses serviront à préparer ton petit parcours.</p>${fields}`;
+ document.querySelectorAll('.age-choice').forEach(btn=>btn.classList.toggle('is-active',btn.dataset.age===age));
+}
+$('age').addEventListener('change',renderAgeOptions);
+document.querySelectorAll('.age-choice').forEach(btn=>btn.addEventListener('click',()=>{$('age').value=btn.dataset.age;renderAgeOptions();}));
+renderAgeOptions();
+
 function plusMinutes(time,mins){let [h,m]=time.split(':').map(Number);let total=(h*60+m+mins)%(24*60);return String(Math.floor(total/60)).padStart(2,'0')+':'+String(total%60).padStart(2,'0')}
 function clockLabel(t){return t}
 function buildPlan(){
- const d=getData(),h=Number(d.departure.slice(0,2)),night=h>=19||h<6,morning=h>=5&&h<11,evening=h>=17&&h<22;
- const durationText=d.duration<2?'un vol court':d.duration<=5?'un vol de 2 à 5 heures':d.duration<=8?'un vol de 5 à 8 heures':d.duration<=11?'un vol de 8 à 11 heures':'un très long vol';
- const sleepText={good:'Il a bien dormi : garde un rythme assez habituel et ne cherche pas à provoquer une sieste.',nap:'Il a déjà fait sa sieste : observe son énergie et propose du repos s’il en ressent le besoin.',short:'Il a peu dormi : allège les activités et garde les repères de repos accessibles.',none:'Il est déjà fatigué : privilégie une installation calme et les habitudes qui le rassurent.',unknown:'Tu verras comment il se sent le jour même : garde une option calme et une activité en réserve.'}[d.sleep];
- const mealText={before:'S’il a déjà mangé, inutile de prévoir un repas immédiat. Garde simplement de quoi grignoter s’il a faim.',airport:'Prévois un vrai moment pour manger à l’aéroport, sans attendre la dernière minute.',plane:'Garde son repas habituel accessible et propose-le quand il a faim et que les consignes le permettent.',milk:'Prévois son lait et le matériel habituel, en tenant compte des règles de transport et de préparation.',unknown:'Garde un repas familier et quelques snacks accessibles : tu décideras selon son appétit.'}[d.meal];
- let ageAdvice={
- newborn:'À cet âge, les repas, les changes et les temps de sommeil peuvent être rapprochés. Garde le lait, les couches et un change très accessibles. Si bébé est très jeune, prématuré ou fragile, demande un avis médical avant le départ.',
- baby:'Prévois les prises de lait et les repas déjà introduits, avec les ustensiles habituels. Les temps d’éveil peuvent être courts : quelques moments calmes et un objet familier peuvent suffire.',
- toddler:'Prévois de petites activités, des aliments familiers et des transitions annoncées avec des mots simples. Il peut avoir envie de bouger : profite des moments où c’est autorisé.',
- young:'Explique les étapes à l’avance et donne-lui de petites missions adaptées. Alterne histoires, jeux d’observation, pauses et temps calme.',
- preschool:'Fais-le participer à la préparation et explique les bruits et les étapes. Prévois plusieurs activités, mais laisse aussi de la place au repos et à l’ennui.'}[d.age];
- let solo=d.traveling==='alone'?'Comme tu voyages seule, privilégie un sac à dos, une seule pochette d’indispensables et demande de l’aide au personnel si tu en as besoin.':d.traveling==='two'?'Avec plusieurs enfants, simplifie au maximum : chaque enfant peut avoir une petite mission adaptée, mais garde les documents et les indispensables dans ton propre sac.':'Si un autre adulte voyage avec toi, répartissez les rôles avant d’arriver à l’aéroport : documents, poussette, sacs et accompagnement de l’enfant.';
- let steps=[];
- steps.push(['Avant de quitter la maison',`Vérifie les documents, les affaires essentielles et les règles de la compagnie. ${d.sleep==='none'||d.sleep==='short'?'Comme il a peu dormi, évite de multiplier les activités avant le départ.':'Essaie de garder ses habitudes autant que possible.'}`]);
- steps.push(['À l’aéroport',`Laisse une marge pour l’enregistrement, les contrôles, les toilettes et les pauses. ${d.meal==='airport'?'Garde un vrai temps pour son repas.':'Observe son appétit et propose à boire ou un snack si besoin.'}`]);
- steps.push(['Juste avant l’embarquement','Dernier change ou passage aux toilettes si nécessaire. Prépare le petit sac qui restera près de toi et vérifie où sera prise en charge la poussette.']);
- if(night||evening) steps.push(['Au début du vol',`Le départ tombe en soirée ou la nuit. Si ton enfant montre des signes de fatigue, passe progressivement en mode calme : doudou, câlin, histoire ou rituel habituel. ${mealText}`]);
- else if(morning) steps.push(['Au début du vol',`Le départ est le matin. Selon l’heure de son dernier petit-déjeuner, propose son repas ou une collation familière. Commence par une activité simple, sans sortir tout le sac. ${mealText}`]);
- else steps.push(['Au début du vol',`Le départ est dans l’après-midi. Le repas ou la sieste habituels peuvent tomber pendant le trajet : reprends ses repères autant que possible, sans te battre avec l’horloge. ${mealText}`]);
- steps.push(['Pendant la première partie du trajet',sleepText]);
- steps.push(['Au milieu du vol',`Pour ${durationText}, fractionne le temps : une activité, une pause, un repas ou snack si besoin, puis du repos. ${d.duration>=7?'Garde quelques jeux et snacks en réserve pour la deuxième partie.':'Inutile de tout sortir : quelques essentiels peuvent suffire.'}`]);
- steps.push(['Avant la descente','Range tranquillement ce qui doit l’être. Si ton enfant est réveillé, proposer à boire ou à avaler peut aider à gérer la pression dans les oreilles. Suis les consignes de ceinture et de l’équipage.']);
- steps.push(['À l’arrivée',`Ne te précipite pas. Vérifie que tu as le doudou, les documents et les sacs. ${d.routine==='sensitive'?'Garde ses repères familiers autant que possible.':'Adapte la suite à son état de fatigue.'}`]);
- const who=d.name?` pour ${escapeHtml(d.name)}`:'';
- const html='<h3>Votre parcours'+who+'</h3><p class="small">'+ageLabels[d.age]+' · Décollage à '+clockLabel(d.departure)+' · '+durationText+'</p>'+steps.map((s,i)=>'<div class="timeline-item"><b>'+s[0]+'</b><br>'+s[1]+'</div>').join('')+'<div class="tip"><strong>Ton repère le plus important :</strong> '+ageAdvice+'</div><p>'+solo+'</p>'+(d.notes?'<p><strong>Ton petit rappel personnel :</strong> '+escapeHtml(d.notes)+'</p>':'')+'<p class="small">Ce parcours est indicatif : les heures sont des repères, pas des obligations. Adapte-le à l’appétit, au sommeil, à l’humeur et aux besoins de ton enfant, ainsi qu’aux consignes de sécurité.</p>';
- $('flightPlan').innerHTML=html;
- // Le parcours complet apparaît aussi immédiatement sous le bouton du formulaire.
+ const d=getData();
+ if(!d.departure){$('profileResult').innerHTML='<strong>Il me manque une information.</strong><p>Indique l’heure de décollage pour préparer votre petit parcours.</p>';return;}
+ const h=Number(d.departure.slice(0,2)), night=h>=19||h<6, morning=h>=5&&h<11, evening=h>=17&&h<22;
+ const durationText=d.duration<2?'vol court':d.duration<=5?'vol de 2 à 5 h':d.duration<=8?'vol de 5 à 8 h':d.duration<=11?'vol de 8 à 11 h':'vol de plus de 11 h';
+ const ageLabels={newborn:'0 à 3 mois',baby:'4 à 11 mois',toddler:'12 à 23 mois',young:'2 à 3 ans',preschool:'4 à 5 ans'};
+ const ageAdvice={
+  newborn:'Garde le lait, les couches et un change à portée de main. À cet âge, suis surtout ses besoins de sommeil et d’alimentation.',
+  baby:'Garde ses prises de lait et ses repas habituels, ainsi qu’un objet familier. Quelques moments d’éveil calmes suffisent.',
+  toddler:'Prévois une petite activité à la fois et annonce les transitions avec des mots simples. Il n’a pas besoin d’être occupé tout le temps.',
+  young:'Explique-lui les grandes étapes et propose une activité simple à la fois : histoire, jeu d’observation ou dessin.',
+  preschool:'Fais-le participer avec une petite mission et garde une activité surprise pour le vol. Laisse aussi des moments tranquilles.'
+ }[d.age];
+ const sleepAdvice={good:'Il a bien dormi : gardez autant que possible votre rythme habituel.',nap:'Il a déjà fait sa sieste : observe son énergie et propose du repos s’il en a envie.',short:'Il a peu dormi : simplifie le programme et garde son doudou ou son objet rassurant accessible.',none:'Il est déjà fatigué : évite d’ajouter des activités et privilégie les moments calmes.',unknown:'Le jour du départ, adapte cette étape à son énergie : activité s’il est en forme, calme s’il fatigue.'}[d.sleep];
+ const mealAdvice={before:'Son repas sera déjà pris : garde simplement une petite collation familière si la faim revient.',airport:'Prévois un moment simple pour manger à l’aéroport, sans attendre le dernier instant.',plane:'Garde son repas habituel accessible et propose-le selon son appétit pendant le vol.',milk:'Prépare son lait et le matériel habituel en respectant les règles de transport et de préparation.',unknown:'Emporte une option familière et décide selon son appétit, sans te mettre la pression.'}[d.meal];
+ const solo=d.traveling==='alone'?'Tu voyages seule : garde les indispensables dans un seul sac facile à porter et n’hésite pas à demander de l’aide.':d.traveling==='two'?'Avec plusieurs enfants : simplifie les affaires et donne, si possible, une petite mission à chacun.':'Si vous êtes deux adultes, répartissez simplement les sacs, les documents et l’accompagnement de l’enfant.';
+ const routine=d.routine==='sensitive'?'Comme il aime ses repères, garde si possible son rituel habituel (doudou, chanson, petit livre).':d.routine==='flexible'?'Son rythme est assez souple : avance tranquillement en suivant ses signes de faim et de fatigue.':'Garde ses habitudes principales, sans chercher à respecter chaque minute.';
+ const a=d.ageAnswers||{};
+ const agePrep=d.age==='newborn'||d.age==='baby'?`${a.feedingCue||mealAdvice}. ${a.changeCue||'Garde les couches et un change à portée de main.'}`:d.age==='toddler'?`${a.foodCue||mealAdvice}. ${a.toiletCue||'Prévois les couches ou un passage aux toilettes selon ses habitudes.'}`:`${a.foodCue||mealAdvice}. ${a.toiletCue||'Prévois un passage aux toilettes et une tenue de secours.'}`;
+ const restCue=a.sleepCue||sleepAdvice;
+ const stages=[
+  {title:'1. Avant de quitter la maison',text:`Prépare les documents et le petit sac accessible. ${restCue} ${agePrep}`},
+  {title:'2. À l’aéroport',text:`Garde du temps pour l’enregistrement, les contrôles et une pause. ${d.meal==='airport'?mealAdvice:'Propose à boire ou une petite collation s’il en a envie.'} ${d.age==='young'||d.age==='preschool'?'Pense à proposer un passage aux toilettes avant l’embarquement.':a.changeCue||''}`},
+  {title:'3. Au moment d’embarquer',text:`Garde près de toi le doudou, le nécessaire adapté à son âge et de quoi boire ou manger. ${solo}`},
+  {title:'4. Pendant le vol',text:`Pour votre ${durationText}, avance par petits moments : repas si besoin, une activité, puis du repos. ${agePrep} ${ageAdvice}`},
+  {title:'5. À l’arrivée',text:`Rassemble doucement vos affaires et vérifie que tu as les documents et le doudou. ${d.age==='newborn'||d.age==='baby'?'Prévois un change si nécessaire.':a.toiletCue||'Propose une pause toilettes si besoin.'} ${routine}`}
+ ];
+ const who=d.name?` de ${escapeHtml(d.name)}`:'';
+ const html=`<div class="eyebrow">Votre petit parcours personnalisé</div><h3>Un voyage à votre rythme${who}</h3><p class="small">${ageLabels[d.age]} · Décollage à ${d.departure} · ${durationText}</p><p>Voici vos 5 repères. Tu n’as pas besoin de tout faire parfaitement : prends chaque étape comme elle vient.</p>${stages.map(s=>`<div class="timeline-item"><b>${s.title}</b><p>${s.text}</p></div>`).join('')}<div class="tip"><strong>Ton petit repère :</strong> ${d.notes?`À ne pas oublier : ${escapeHtml(d.notes)}. `:''}${routine}</div><p class="small">Ce guide est un repère souple, pas un horaire obligatoire. Adapte-le à ton enfant et aux consignes de la compagnie et de l’équipage.</p>`;
  $('profileResult').innerHTML=html;
+ $('flightPlan').innerHTML=html;
  $('profileResult').scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-$('build').addEventListener('click',buildPlan);$('buildAgain').addEventListener('click',buildPlan);
+$('build').addEventListener('click',()=>{try{buildPlan()}catch(err){console.error(err);$('profileResult').innerHTML='<strong>Oups, je n’ai pas réussi à créer le parcours.</strong><p>Vérifie tes réponses puis réessaie. Si le problème continue, actualise la page.</p>';}});$('buildAgain').addEventListener('click',()=>{try{buildPlan()}catch(err){console.error(err);$('flightPlan').textContent='Impossible de générer le parcours. Réessaie après avoir actualisé la page.';}});
 const allBoxes=[...document.querySelectorAll('#checks input')];
 function update(){let n=allBoxes.filter(b=>b.checked).length;$('bar').style.width=(n/allBoxes.length*100)+'%';$('count').textContent=n+' élément'+(n>1?'s':'')+' sur '+allBoxes.length+' prêt'+(n>1?'s':'');}
 allBoxes.forEach(b=>b.addEventListener('change',update));
 $('reset').addEventListener('click',()=>{allBoxes.forEach(b=>b.checked=false);update()});update();
 </script>
-<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js?v=rose-age-2").catch(()=>{}));}</script>
 </body></html>
