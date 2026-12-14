@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#edf5f8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mon compagnon voyage">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Voyager avec ton enfant sans perdre la tête — Le compagnon de voyage</title>
+<style>
+:root{--bg:#edf5f8;--paper:#fff;--ink:#20384b;--muted:#617789;--teal:#287f86;--gold:#efbd63;--line:#d9e5e9;--soft:#e8f2f1;--rose:#fbf0ed;--shadow:0 10px 30px rgba(32,56,75,.06)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:18px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:820px;margin:auto;padding:20px 17px 70px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.16;letter-spacing:-.025em}h1{font-size:clamp(2.5rem,9vw,4.2rem);margin:8px 0 14px}h2{font-size:clamp(1.65rem,5vw,2.1rem);margin:0 0 12px}h3{font-size:1.2rem;margin:22px 0 7px}p{margin:10px 0}.eyebrow{color:var(--teal);font-size:.77rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+header{padding:48px 8px 30px}.lead{font-size:1.14rem;max-width:650px;color:var(--muted)}.pill{display:inline-block;background:#fff0d2;color:#76521c;border-radius:99px;padding:5px 13px;font-weight:750;font-size:.84rem;margin-top:12px}
+.hero-note{margin-top:24px;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);font-family:Georgia,serif;font-size:1.15rem}
+nav,.card,.panel,.callout,.profile,.checklist{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px;margin:15px 0}
+nav{box-shadow:var(--shadow)}nav strong{display:block;margin-bottom:5px}nav a{display:block;padding:8px 0;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}nav a:last-child{border:0}nav b{color:var(--teal)}
+section{padding-top:36px}.muted,.small{color:var(--muted)}.small{font-size:.9rem}.callout{border-left:5px solid var(--gold);font-family:Georgia,serif;font-size:1.1rem}.tip{background:var(--soft);padding:14px 16px;border-radius:14px;margin:15px 0}.tip strong{color:var(--teal)}.caution{background:var(--rose);padding:14px 16px;border-radius:14px;margin:15px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}.card{margin:0;box-shadow:none}.card h3{margin-top:2px}
+ul,ol{padding-left:22px}li{padding:3px 0}
+label{display:block;font-weight:700;margin:11px 0 5px}input[type=text],input[type=time],input[type=number],select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:#fff;color:#20384b;font:inherit}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--teal);margin:3px 0 0;flex:none}
+button{border:0;border-radius:99px;background:var(--teal);color:white;padding:12px 18px;font:inherit;font-weight:750;cursor:pointer;margin-top:12px}button.secondary{background:#edf3f5;color:var(--ink);border:1px solid var(--line)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.profile{box-shadow:var(--shadow)}.profile h3{margin-top:0}.result{background:#f5faf9;border:1px solid var(--line);border-radius:15px;padding:16px;margin-top:16px}.result h3{margin:0 0 8px}.timeline-item{padding:12px 0;border-bottom:1px solid var(--line)}.timeline-item:last-child{border:0}.timeline-item b{color:var(--teal)}
+.checklist label{display:flex;gap:11px;align-items:flex-start;font-weight:450;padding:8px 0;border-bottom:1px solid var(--line);margin:0}.checklist label:last-child{border:0}
+.progress{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:12px}.progress span{display:block;height:100%;width:0;background:var(--teal);transition:width .2s}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:3px 9px;font-size:.78rem;color:var(--muted);margin:3px 4px 3px 0}
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin:10px 0}summary{font-weight:750;cursor:pointer}
+footer{padding:34px 8px 10px;color:var(--muted)}footer a{color:var(--teal)}
+@media(max-width:560px){.two{grid-template-columns:1fr}main{padding-left:14px;padding-right:14px}.card,.panel,.profile,.checklist,nav{padding:15px}}
+@media(prefers-color-scheme:dark){:root{--bg:#122333;--paper:#1c3447;--ink:#edf5fa;--muted:#b1c3cf;--teal:#72c5c5;--line:#365064;--soft:#243f4c;--rose:#3c3034;--shadow:0 10px 30px rgba(0,0,0,.12)}input[type=text],input[type=time],input[type=number],select,textarea{background:#1c3447;color:#edf5fa}.result{background:#203b47}.hero-note{background:#1c3447}}
+</style>
+</head>
+<body><main>
+<header id="top">
+<div class="eyebrow">Le compagnon de voyage des petits et de leurs parents</div>
+<h1>Voyager avec ton enfant sans perdre la tête</h1>
+<p class="lead">Un guide tout doux, concret et personnalisable pour préparer le départ, vivre le vol à votre rythme et traverser les petits imprévus. Les conseils d’une ancienne hôtesse de l’air et d’une maman.</p>
+<span class="pill">De la naissance à 5 ans · 18 ans en cabine</span>
+<div class="hero-note">« Je ne vais pas te promettre un vol parfait. Je vais simplement partager avec toi ce qui m’a aidée, en cabine et comme maman, pour que tu partes avec quelques repères… et un peu plus de sérénité. »</div>
+</header>
+
+<nav aria-label="Sommaire">
+<strong>Ton voyage, étape par étape</strong>
+<a href="#profil"><b>01</b> · Prépare ton voyage</a>
+<a href="#avant"><b>02</b> · Avant de partir</a>
+<a href="#sac"><b>03</b> · Le sac cabine</a>
+<a href="#aeroport"><b>04</b> · À l’aéroport et à l’embarquement</a>
+<a href="#monvol"><b>05</b> · Ton parcours de vol personnalisé</a>
+<a href="#age"><b>06</b> · Les repères selon son âge</a>
+<a href="#imprevus"><b>07</b> · Les petits imprévus</a>
+<a href="#arrivee"><b>08</b> · L’arrivée et le retour au rythme</a>
+<a href="#check"><b>09</b> · Les checklists</a>
+<a href="#memo"><b>10</b> · Mes petits mémos de voyage</a>
+</nav>
+
+<section id="profil">
+<div class="eyebrow">01 · Ton voyage commence ici</div><h2>Faisons connaissance avec votre trajet</h2>
+<p>Avant de te donner un déroulé, j’aimerais connaître un peu votre façon de voyager. Tu peux remplir cette fiche maintenant ou y revenir quand tu auras tes horaires. Elle sert à préparer des repères, pas à enfermer ton enfant dans un planning.</p>
+<div class="profile">
+<div class="two">
+<div><label for="childName">Le prénom de ton enfant (facultatif)</label><input id="childName" type="text" placeholder="Son petit prénom"></div>
+<div><label for="age">Son âge</label><select id="age"><option value="newborn">0 à 3 mois</option><option value="baby">4 à 11 mois</option><option value="toddler" selected>12 à 23 mois</option><option value="young">2 à 3 ans</option><option value="preschool">4 à 5 ans</option></select></div>
+<div><label for="departure">Heure de décollage</label><input id="departure" type="time" value="09:00"></div>
+<div><label for="duration">Durée prévue du vol</label><select id="duration"><option value="1.5">Moins de 2 heures</option><option value="4">2 à 5 heures</option><option value="7" selected>5 à 8 heures</option><option value="10">8 à 11 heures</option><option value="13">Plus de 11 heures</option></select></div>
+<div><label for="lastSleep">Son dernier sommeil avant le vol</label><select id="lastSleep"><option value="good">Il a bien dormi</option><option value="nap">Il a déjà fait sa sieste</option><option value="short">Il a peu dormi</option><option value="none">Il n’a pas dormi / il est fatigué</option><option value="unknown">Je ne sais pas encore</option></select></div>
+<div><label for="lastMeal">Son dernier repas</label><select id="lastMeal"><option value="before">Il aura mangé avant le départ</option><option value="airport">Il mangera à l’aéroport</option><option value="plane">Il mangera pendant le vol</option><option value="milk">Il prendra son lait / biberon habituel</option><option value="unknown">À décider selon son appétit</option></select></div>
+<div><label for="traveling">Tu voyages…</label><select id="traveling"><option value="with">Avec un autre adulte</option><option value="alone">Seule avec ton enfant</option><option value="two">Seule avec deux enfants ou plus</option></select></div>
+<div><label for="routine">Son rythme habituel</label><select id="routine"><option value="regular">Plutôt régulier</option><option value="flexible">Assez flexible</option><option value="sensitive">Il a besoin de ses repères pour dormir / manger</option></select></div>
+</div>
+<label for="notes">Un détail important à garder en tête ? (facultatif)</label><textarea id="notes" rows="3" placeholder="Ex. : il n'aime pas les changements, il a besoin de son doudou, il prend encore plusieurs biberons…"></textarea>
+<button type="button" id="build">Créer notre parcours personnalisé</button>
+<p class="small">Tes réponses restent dans cette page pendant ta visite. Le guide ne remplace pas les consignes de la compagnie ni un avis médical.</p>
+<div id="profileResult" class="result" aria-live="polite"><strong>Votre parcours apparaîtra ici.</strong><p>Renseigne les éléments ci-dessus puis appuie sur « Créer notre parcours personnalisé ».</p></div>
+</div>
+</section>
+
+<section id="avant">
+<div class="eyebrow">02 · Avant de partir</div><h2>On prépare l’essentiel, pas un déménagement.</h2>
+<p>Si je peux te donner un premier conseil, c’est de ne pas chercher à prévoir chaque minute. Avec un enfant, il y aura peut-être une couche à changer au mauvais moment, un goûter réclamé juste après le repas ou une envie soudaine de bras. C’est normal.</p>
+<p>Le but, c’est d’avoir sous la main ce qui peut vraiment te simplifier la vie : de quoi le changer, le nourrir, le rassurer et l’occuper un peu.</p>
+<div class="callout">Tu n’as pas besoin d’un voyage parfait. Tu as besoin de quelques repères et de la liberté de t’adapter.</div>
+<h3>Quelques jours avant le départ</h3>
+<ul><li>Vérifie les passeports, les documents de ton enfant et les éventuelles autorisations nécessaires selon votre situation et votre destination.</li><li>Regarde les règles de ta compagnie pour la poussette, les bagages cabine, le siège enfant, le berceau et les équipements bébé.</li><li>Vérifie les conditions de transport des aliments, liquides, médicaments et équipements médicaux auprès de l’aéroport et de la compagnie.</li><li>Si possible, fais le check-in en ligne et regarde les options de sièges adaptées à votre famille.</li><li>Prépare les affaires en fonction de l’âge, des habitudes et de la durée du trajet.</li></ul>
+<div class="tip"><strong>Mon astuce d’ancienne hôtesse :</strong> garde les documents dans une pochette unique, toujours au même endroit. Le moment du contrôle est beaucoup plus simple quand tu n’as pas à fouiller tout ton sac.</div>
+<h3>La veille</h3><ul><li>Prépare les vêtements de voyage, avec une couche facile à enlever si besoin.</li><li>Charge ton téléphone et les appareils utiles. Télécharge les contenus hors ligne si tu comptes en utiliser.</li><li>Prépare le sac cabine et garde les objets indispensables dans une poche accessible.</li><li>Essaie de conserver autant que possible les habitudes de ton enfant. Pas besoin de bouleverser sa journée pour « le fatiguer » avant le vol.</li></ul>
+<div class="caution"><strong>Documents et autorisations :</strong> les exigences varient selon les pays, la nationalité, le trajet et la situation familiale. Vérifie les sources officielles pour chaque pays concerné, surtout si tu voyages seule avec ton enfant.</div>
+</section>
+
+<section id="sac">
+<div class="eyebrow">03 · Le sac cabine</div><h2>Ton petit kit de secours</h2>
+<p>Je préfère un sac organisé en petites pochettes plutôt qu’un grand sac où tout se mélange. Mets les indispensables au-dessus : tu dois pouvoir les attraper d’une main, même avec ton enfant dans les bras.</p>
+<div class="grid">
+<div class="card"><h3>Pour le changer</h3><ul><li>Couches en quantité adaptée à la durée du voyage, avec une marge pour les retards</li><li>Crème et lingettes ou coton</li><li>Lange pour la table à langer</li><li>Sacs pour les vêtements souillés</li><li>Un change complet par enfant, plus un haut pour toi si possible</li></ul></div>
+<div class="card"><h3>Pour le rassurer</h3><ul><li>Doudou et tétine si besoin</li><li>Petit vêtement chaud</li><li>Livre préféré ou rituel du coucher</li><li>Une ou deux petites surprises</li></ul></div>
+<div class="card"><h3>Pour l’occuper</h3><ul><li>Stickers et petit carnet</li><li>Crayons adaptés à son âge</li><li>Petit jeu facile à ranger</li><li>Activité qu’il connaît déjà</li></ul></div>
+<div class="card"><h3>Pour ses besoins</h3><ul><li>Repas et snacks familiers</li><li>Biberon, lait ou gourde habituelle</li><li>Eau après le contrôle, selon les règles locales</li><li>Médicaments nécessaires et matériel associé</li></ul></div>
+</div>
+<h3>Le repas : simple et familier</h3>
+<p>Tu peux prévoir des aliments que ton enfant connaît et mange facilement : petites boulettes bien cuites, mini-quiches, compote ou fruit préparé de façon sûre. Adapte toujours les textures et la taille des morceaux à ses capacités de mastication, et reste près de lui pendant qu’il mange.</p>
+<p>Pour les tout-petits, évite les aliments présentant un risque d’étouffement : aliments ronds entiers, morceaux durs ou aliments difficiles à mâcher. Les quantités dépendent de son âge, de son appétit et de la durée du trajet : mieux vaut prévoir une marge sans le forcer à manger.</p>
+<div class="tip"><strong>Mon conseil :</strong> évite de tester un nouvel aliment le jour du vol. Et pour les aliments qui doivent rester au frais, prévois une conservation adaptée et vérifie les règles de sûreté de l’aéroport.</div>
+<h3>Le petit sac à garder sous le siège</h3><p>Si la compagnie te le permet, garde près de toi une petite pochette avec une couche, quelques lingettes, un change léger, une boisson ou un biberon, un snack, le doudou et une activité. Le reste peut être rangé selon les consignes de l’équipage.</p>
+</section>
+
+<section id="aeroport">
+<div class="eyebrow">04 · À l’aéroport</div><h2>On ralentit dès le début</h2>
+<p>Avec un enfant, le temps est ton allié. Si tu peux, arrive avec une marge confortable : l’enregistrement, les contrôles, les toilettes et les petits arrêts prennent parfois plus longtemps que prévu.</p>
+<h3>À l’enregistrement</h3><ul><li>Garde les documents faciles à sortir.</li><li>Demande où et quand la poussette sera récupérée : à la porte de l’avion ou au tapis bagages, selon les règles du trajet.</li><li>Vérifie les places et les équipements réservés, sans supposer qu’un berceau ou un siège particulier est automatiquement garanti.</li></ul>
+<h3>Au contrôle de sûreté</h3><p>Regroupe les liquides, le lait et l’alimentation de bébé pour les présenter selon les consignes du contrôle. Les règles peuvent différer d’un aéroport à l’autre. Si tu as un doute, signale dès le début que tu voyages avec un tout-petit et demande comment procéder.</p>
+<h3>Après le contrôle</h3><p>Si tu as un peu de temps, fais une vraie pause. Propose de l’eau, un snack si besoin, un passage aux toilettes ou un moment pour regarder les avions. Laisse ton enfant bouger dans les espaces où c’est autorisé.</p>
+<h3>Juste avant d’embarquer</h3><p>Vérifie la couche ou propose les toilettes. Prépare la poussette selon les consignes de la compagnie et garde près de toi le petit sac dont tu auras besoin à bord.</p>
+<div class="tip"><strong>Mon conseil :</strong> embarquer tôt peut te laisser plus de temps pour t’installer, mais ce n’est pas une règle absolue. Choisis ce qui sera le plus confortable pour toi et ton enfant, selon les consignes de la compagnie.</div>
+<h3>Si tu voyages seule</h3><p>Ne porte pas plus que tu ne peux gérer. Un sac à dos peut te laisser les mains libres. Demande à l’équipe au sol où tu peux obtenir de l’aide pour la poussette ou les bagages. Et si tu as plusieurs enfants, pense à ce que tu peux faire en gardant chacun près de toi pendant les déplacements.</p>
+</section>
+
+<section id="monvol">
+<div class="eyebrow">05 · Le cœur du compagnon</div><h2>Ton parcours de vol personnalisé</h2>
+<p>Un vol ne se déroule pas de la même façon à 8 h du matin, à 15 h ou à 23 h. Et l’heure ne fait pas tout : le dernier repas, le sommeil, l’âge et le tempérament de ton enfant comptent aussi.</p>
+<p>Utilise la fiche du début et génère ton parcours. Tu peux modifier les réponses si la journée ne se passe pas comme prévu. Le déroulé est construit autour des grandes étapes du voyage, pas d’un horaire rigide.</p>
+<div class="profile">
+<h3>Un vol du matin, de l’après-midi ou de nuit ?</h3>
+<p class="small">Le parcours tient compte de l’heure du départ, de la durée, du dernier sommeil, du repas et de l’âge renseignés dans ta fiche.</p>
+<button type="button" id="buildAgain">Actualiser mon parcours</button>
+<div id="flightPlan" class="result" aria-live="polite"><strong>Ton parcours personnalisé apparaîtra ici.</strong><p>Commence par remplir la fiche « Prépare ton voyage » au début du guide.</p></div>
+</div>
+<h3>Les oreilles au décollage et à la descente</h3>
+<p>Les changements de pression peuvent gêner certains enfants. S’il est réveillé, proposer le sein, le biberon, une gourde ou une boisson adaptée à son âge peut l’encourager à déglutir. Pour un enfant plus grand, boire par petites gorgées ou avaler peut aider. S’il dort paisiblement, ne le réveille pas uniquement pour cela. Si la douleur est importante ou inhabituelle, demande conseil à un professionnel de santé.</p>
+<h3>Le sommeil à bord</h3><p>Reprends autant que possible les petits repères de la maison : pyjama si pratique, doudou, histoire, câlin. Pour le sommeil et l’installation, respecte toujours les consignes de sécurité de l’équipage et les règles de ton siège ou de ton équipement. Un bébé doit être installé selon les consignes applicables à l’équipement utilisé, et non laissé dans un dispositif lorsque l’équipage demande de l’en retirer.</p>
+<div class="caution"><strong>Sécurité avant tout :</strong> les règles concernant les bébés voyageant sur les genoux, les ceintures additionnelles et les sièges auto varient selon les compagnies et les autorités. Vérifie la procédure exacte auprès de ta compagnie avant le départ et suis les consignes de l’équipage. Ne suppose pas qu’une ceinture d’extension ou un siège est fourni automatiquement.</div>
+<h3>Et si le vol dure longtemps ?</h3><p>Fractionne mentalement le trajet : installation, premier temps calme, repas ou snack, repos, activité, puis préparation de la descente. Tu n’as pas besoin de divertir ton enfant pendant des heures. Garde des idées en réserve et laisse aussi de la place aux moments où il ne se passe rien.</p>
+</section>
+
+<section id="age">
+<div class="eyebrow">06 · Des repères selon son âge</div><h2>Chaque âge a ses petits besoins</h2>
+<p>Ce ne sont pas des règles absolues : deux enfants du même âge peuvent avoir des rythmes très différents. Prends ce qui te parle et adapte le reste.</p>
+<details open><summary>De la naissance à 3 mois</summary><p>À cet âge, les besoins de proximité, de lait et de sommeil rythment beaucoup la journée. Garde le nécessaire pour les repas, les changes et le réconfort accessible. Les périodes d’éveil peuvent être courtes : une voix familière, un câlin et un environnement calme peuvent suffire.</p><p>Avant le voyage, demande conseil à un professionnel de santé si ton bébé est prématuré, présente un problème de santé ou si tu as la moindre inquiétude concernant son aptitude à voyager.</p></details>
+<details><summary>De 4 à 11 mois</summary><p>Le rythme peut changer vite : lait, repas selon le stade de diversification, siestes et besoin de bouger. Prévois ses aliments habituels et le matériel nécessaire, sans compter uniquement sur le service à bord. Un jouet familier, un anneau adapté et des chansons peuvent aider à varier les moments d’éveil.</p></details>
+<details><summary>De 12 à 23 mois</summary><p>C’est souvent l’âge de l’exploration et du « je veux faire tout seul ». Prévois de petites activités faciles à sortir, des snacks adaptés et des moments où il peut bouger quand c’est autorisé. Les transitions peuvent être difficiles : annonce ce qui arrive avec des phrases simples et garde le doudou à portée de main.</p></details>
+<details><summary>De 2 à 3 ans</summary><p>Ton enfant comprend de mieux en mieux les étapes, mais attendre reste difficile. Explique le voyage comme une petite aventure : « On va montrer les passeports, puis chercher notre avion. » Les petits jeux d’observation, les autocollants, les histoires et les choix simples (« le livre ou les crayons ? ») peuvent l’aider à participer.</p></details>
+<details><summary>De 4 à 5 ans</summary><p>Tu peux davantage le préparer en amont : regarder des photos d’un avion, expliquer les bruits et les étapes, lui confier un petit sac léger ou une mission adaptée. Prévois des activités variées, mais ne remplis pas chaque minute. Il peut aussi avoir besoin d’être rassuré même s’il est déjà grand.</p></details>
+<div class="tip"><strong>Petit rappel :</strong> l’âge ne suffit pas à déterminer les besoins. Tiens compte de son développement, de ses habitudes alimentaires, de sa façon de communiquer et de ce qui le rassure.</div>
+</section>
+
+<section id="imprevus">
+<div class="eyebrow">07 · Les petits imprévus</div><h2>Quand tout ne se passe pas comme prévu</h2>
+<details open><summary>Il pleure et tu sens les regards</summary><p>Respire. Tu n’as pas à gérer les émotions de toute la cabine. Demande-toi simplement : a-t-il faim, sommeil, chaud, froid, mal quelque part ou besoin d’être rassuré ? Un câlin, un peu d’eau, un change ou une pause peuvent parfois aider. Et tu peux demander de l’aide à l’équipage.</p></details>
+<details><summary>Il refuse de s’asseoir</summary><p>Propose-lui de participer : « Tu peux m’aider à mettre la ceinture ? » Transforme le geste en petit rituel si cela l’amuse, mais ne négocie jamais le respect des consignes de sécurité. La ceinture et le dispositif de retenue doivent rester utilisés comme demandé.</p></details>
+<details><summary>Il s’ennuie ou s’agite</summary><p>Change doucement de proposition : regarder par le hublot, feuilleter un livre, prendre un snack, écouter une histoire ou faire une pause calme. Si l’équipage l’autorise et que les conditions de sécurité le permettent, un petit déplacement peut lui faire du bien.</p></details>
+<details><summary>Il ne veut pas manger</summary><p>Ne transforme pas le repas en bataille. Propose plus tard une petite portion d’un aliment familier et veille surtout à ce qu’il puisse boire selon ses besoins. Si ton enfant a un régime particulier ou une condition médicale, prépare le nécessaire avec les conseils de son professionnel de santé.</p></details>
+<details><summary>Il a peur des bruits ou des turbulences</summary><p>Explique simplement ce qu’il entend : « L’avion fait du bruit parce qu’il vole. Je suis là avec toi. » Pendant les turbulences, reste calme, garde ton enfant correctement attaché selon les consignes et suis les indications de l’équipage. Évite de lui promettre qu’il ne se passera jamais rien ; rassure-le sur le fait que tu es avec lui.</p></details>
+<details><summary>Il vomit ou semble malade</summary><p>Préviens l’équipage, garde un sac et un change à portée de main, parle-lui doucement et propose de petites gorgées s’il peut boire. Ne le force pas à manger. En cas de symptômes inquiétants, de vomissements répétés ou d’altération de son état, demande rapidement une aide médicale. Ce guide ne remplace pas un avis médical.</p></details>
+<details><summary>Tu voyages seule et tu te sens dépassée</summary><p>Pose les affaires, sécurise ton enfant selon les consignes, puis demande de l’aide à l’équipage ou au personnel au sol. Tu n’as pas à tout porter ni à tout faire en même temps. Un sac moins rempli et des objets regroupés dans une seule pochette peuvent vraiment alléger les choses.</p></details>
+<div class="callout">Tu fais de ton mieux avec ce que tu as, au moment où tu le vis. C’est déjà beaucoup.</div>
+</section>
+
+<section id="arrivee">
+<div class="eyebrow">08 · Après l’atterrissage</div><h2>On a atterri… doucement maintenant.</h2>
+<p>Avant de te précipiter, prends quelques secondes pour rassembler tes affaires et vérifier que tu as tout : doudou, documents, téléphone, sacs et poussette. Si tu as besoin d’un coup de main, demande-le à l’équipage avant de quitter l’avion.</p>
+<h3>À l’aéroport d’arrivée</h3><p>À l’immigration et à la récupération des bagages, suis les indications de l’aéroport. Si tu hésites sur la file ou la procédure, demande à un agent. Si ton enfant est épuisé, fais au plus simple : l’objectif est de rejoindre tranquillement votre prochaine étape.</p>
+<h3>Le décalage horaire</h3><p>Si vous changez de fuseau horaire, ne te mets pas la pression pour que tout rentre dans l’ordre dès le premier soir. La lumière du jour, les repas et les temps de repos peuvent aider à retrouver progressivement le rythme local. Adapte les journées à l’âge et à la fatigue de ton enfant. Pour les tout-petits ou les enfants ayant des besoins médicaux particuliers, demande conseil à un professionnel de santé avant le voyage.</p>
+<h3>Le lendemain</h3><p>Si possible, prévois une journée légère. Un enfant peut avoir besoin de récupérer, même si le vol s’est bien passé. Garde quelques habitudes familières et laisse le temps faire son travail.</p>
+</section>
+
+<section id="check">
+<div class="eyebrow">09 · Les listes qui rassurent</div><h2>Ta checklist avant de fermer la porte</h2>
+<p>Coche au fur et à mesure. Cette liste est là pour t’aider, pas pour te mettre la pression.</p>
+<div class="checklist" id="checks">
+<label><input type="checkbox"> Passeports et documents de voyage</label>
+<label><input type="checkbox"> Autorisations et exigences de la destination vérifiées</label>
+<label><input type="checkbox"> Règles de la compagnie vérifiées (poussette, siège, bagages, berceau)</label>
+<label><input type="checkbox"> Couches, nécessaire de change et lange</label>
+<label><input type="checkbox"> Un change complet pour chaque enfant</label>
+<label><input type="checkbox"> Repas, lait ou alimentation habituelle</label>
+<label><input type="checkbox"> Snacks familiers et eau selon les règles de sûreté</label>
+<label><input type="checkbox"> Doudou, tétine ou objet rassurant</label>
+<label><input type="checkbox"> Petit vêtement chaud</label>
+<label><input type="checkbox"> Livre, stickers ou petite activité</label>
+<label><input type="checkbox"> Médicaments nécessaires et matériel associé</label>
+<label><input type="checkbox"> Poussette et accessoires prêts</label>
+<label><input type="checkbox"> Téléphone chargé et documents accessibles</label>
+</div>
+<div class="progress"><span id="bar"></span></div><p class="small" id="count" aria-live="polite">0 élément prêt</p>
+<button class="secondary" id="reset" type="button">Tout décocher</button>
+<h3>La mini-checklist juste avant l’embarquement</h3>
+<div class="checklist" id="boarding">
+<label><input type="checkbox"> Dernier passage aux toilettes / dernier change si besoin</label>
+<label><input type="checkbox"> Poussette préparée selon les consignes</label>
+<label><input type="checkbox"> Doudou et petit sac accessibles</label>
+<label><input type="checkbox"> Boisson, repas ou snack à portée de main</label>
+<label><input type="checkbox"> Documents et téléphone rangés au même endroit</label>
+</div>
+</section>
+
+<section id="memo">
+<div class="eyebrow">10 · À garder avec toi</div><h2>Mes petits mémos de voyage</h2>
+<div class="grid">
+<div class="card"><h3>Mon mémo maman</h3><p>Je peux demander de l’aide. Je peux changer de plan. Je peux laisser tomber une activité prévue. Mon enfant n’a pas besoin que je sois parfaite : il a besoin que je sois présente.</p></div>
+<div class="card"><h3>Mon mémo cabine</h3><p>Les consignes de sécurité passent avant le confort et les habitudes. Si quelque chose n’est pas clair, je demande à l’équipage plutôt que de deviner.</p></div>
+<div class="card"><h3>Mon mémo repas</h3><p>Je privilégie les aliments familiers, adaptés à son âge et conservés correctement. Je reste près de lui pendant qu’il mange et je ne le force pas.</p></div>
+<div class="card"><h3>Mon mémo imprévus</h3><p>Je m’arrête, je respire, j’observe ce dont mon enfant a besoin, puis je choisis une seule prochaine étape.</p></div>
+</div>
+<div class="callout">Et surtout, n’oublie pas : tu pars en voyage avec ton enfant, pas en examen. Il y aura peut-être des imprévus, des rires, des pleurs et de beaux souvenirs. Vous allez trouver votre rythme, ensemble.</div>
+</section>
+
+<footer>
+<p><strong>Un dernier mot de maman à maman.</strong></p>
+<p>J’espère que ce compagnon t’aidera à préparer ton départ avec un peu plus de légèreté. Garde ce qui te parle, adapte le reste à ton enfant et fais-toi confiance. Chaque voyage est différent, et c’est très bien comme ça.</p>
+<p class="small">Les règles de transport, de sûreté, de documents, de sièges et d’équipements varient selon les pays, les aéroports, les avions et les compagnies. Vérifie toujours les consignes officielles applicables à ton trajet. Les informations de ce guide sont générales et ne remplacent pas un avis médical ou les instructions de l’équipage.</p>
+<a href="#top">↑ Revenir au début</a>
+</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const ageLabels={newborn:'0 à 3 mois',baby:'4 à 11 mois',toddler:'12 à 23 mois',young:'2 à 3 ans',preschool:'4 à 5 ans'};
+function getData(){return {name:$('childName').value.trim(),age:$('age').value,departure:$('departure').value||'09:00',duration:Number($('duration').value),sleep:$('lastSleep').value,meal:$('lastMeal').value,traveling:$('traveling').value,routine:$('routine').value,notes:$('notes').value.trim()}}
+function plusMinutes(time,mins){let [h,m]=time.split(':').map(Number);let total=(h*60+m+mins)%(24*60);return String(Math.floor(total/60)).padStart(2,'0')+':'+String(total%60).padStart(2,'0')}
+function clockLabel(t){return t}
+function buildPlan(){
+ const d=getData(),h=Number(d.departure.slice(0,2)),night=h>=19||h<6,morning=h>=5&&h<11,evening=h>=17&&h<22;
+ const durationText=d.duration<2?'un vol court':d.duration<=5?'un vol de 2 à 5 heures':d.duration<=8?'un vol de 5 à 8 heures':d.duration<=11?'un vol de 8 à 11 heures':'un très long vol';
+ const sleepText={good:'Il a bien dormi : garde un rythme assez habituel et ne cherche pas à provoquer une sieste.',nap:'Il a déjà fait sa sieste : observe son énergie et propose du repos s’il en ressent le besoin.',short:'Il a peu dormi : allège les activités et garde les repères de repos accessibles.',none:'Il est déjà fatigué : privilégie une installation calme et les habitudes qui le rassurent.',unknown:'Tu verras comment il se sent le jour même : garde une option calme et une activité en réserve.'}[d.sleep];
+ const mealText={before:'S’il a déjà mangé, inutile de prévoir un repas immédiat. Garde simplement de quoi grignoter s’il a faim.',airport:'Prévois un vrai moment pour manger à l’aéroport, sans attendre la dernière minute.',plane:'Garde son repas habituel accessible et propose-le quand il a faim et que les consignes le permettent.',milk:'Prévois son lait et le matériel habituel, en tenant compte des règles de transport et de préparation.',unknown:'Garde un repas familier et quelques snacks accessibles : tu décideras selon son appétit.'}[d.meal];
+ let ageAdvice={
+ newborn:'À cet âge, les repas, les changes et les temps de sommeil peuvent être rapprochés. Garde le lait, les couches et un change très accessibles. Si bébé est très jeune, prématuré ou fragile, demande un avis médical avant le départ.',
+ baby:'Prévois les prises de lait et les repas déjà introduits, avec les ustensiles habituels. Les temps d’éveil peuvent être courts : quelques moments calmes et un objet familier peuvent suffire.',
+ toddler:'Prévois de petites activités, des aliments familiers et des transitions annoncées avec des mots simples. Il peut avoir envie de bouger : profite des moments où c’est autorisé.',
+ young:'Explique les étapes à l’avance et donne-lui de petites missions adaptées. Alterne histoires, jeux d’observation, pauses et temps calme.',
+ preschool:'Fais-le participer à la préparation et explique les bruits et les étapes. Prévois plusieurs activités, mais laisse aussi de la place au repos et à l’ennui.'}[d.age];
+ let solo=d.traveling==='alone'?'Comme tu voyages seule, privilégie un sac à dos, une seule pochette d’indispensables et demande de l’aide au personnel si tu en as besoin.':d.traveling==='two'?'Avec plusieurs enfants, simplifie au maximum : chaque enfant peut avoir une petite mission adaptée, mais garde les documents et les indispensables dans ton propre sac.':'Si un autre adulte voyage avec toi, répartissez les rôles avant d’arriver à l’aéroport : documents, poussette, sacs et accompagnement de l’enfant.';
+ let steps=[];
+ steps.push(['Avant de quitter la maison',`Vérifie les documents, les affaires essentielles et les règles de la compagnie. ${d.sleep==='none'||d.sleep==='short'?'Comme il a peu dormi, évite de multiplier les activités avant le départ.':'Essaie de garder ses habitudes autant que possible.'}`]);
+ steps.push(['À l’aéroport',`Laisse une marge pour l’enregistrement, les contrôles, les toilettes et les pauses. ${d.meal==='airport'?'Garde un vrai temps pour son repas.':'Observe son appétit et propose à boire ou un snack si besoin.'}`]);
+ steps.push(['Juste avant l’embarquement','Dernier change ou passage aux toilettes si nécessaire. Prépare le petit sac qui restera près de toi et vérifie où sera prise en charge la poussette.']);
+ if(night||evening) steps.push(['Au début du vol',`Le départ tombe en soirée ou la nuit. Si ton enfant montre des signes de fatigue, passe progressivement en mode calme : doudou, câlin, histoire ou rituel habituel. ${mealText}`]);
+ else if(morning) steps.push(['Au début du vol',`Le départ est le matin. Selon l’heure de son dernier petit-déjeuner, propose son repas ou une collation familière. Commence par une activité simple, sans sortir tout le sac. ${mealText}`]);
+ else steps.push(['Au début du vol',`Le départ est dans l’après-midi. Le repas ou la sieste habituels peuvent tomber pendant le trajet : reprends ses repères autant que possible, sans te battre avec l’horloge. ${mealText}`]);
+ steps.push(['Pendant la première partie du trajet',sleepText]);
+ steps.push(['Au milieu du vol',`Pour ${durationText}, fractionne le temps : une activité, une pause, un repas ou snack si besoin, puis du repos. ${d.duration>=7?'Garde quelques jeux et snacks en réserve pour la deuxième partie.':'Inutile de tout sortir : quelques essentiels peuvent suffire.'}`]);
+ steps.push(['Avant la descente','Range tranquillement ce qui doit l’être. Si ton enfant est réveillé, proposer à boire ou à avaler peut aider à gérer la pression dans les oreilles. Suis les consignes de ceinture et de l’équipage.']);
+ steps.push(['À l’arrivée',`Ne te précipite pas. Vérifie que tu as le doudou, les documents et les sacs. ${d.routine==='sensitive'?'Garde ses repères familiers autant que possible.':'Adapte la suite à son état de fatigue.'}`]);
+ const who=d.name?` pour ${escapeHtml(d.name)}`:'';
+ const html='<h3>Votre parcours'+who+'</h3><p class="small">'+ageLabels[d.age]+' · Décollage à '+clockLabel(d.departure)+' · '+durationText+'</p>'+steps.map((s,i)=>'<div class="timeline-item"><b>'+s[0]+'</b><br>'+s[1]+'</div>').join('')+'<div class="tip"><strong>Ton repère le plus important :</strong> '+ageAdvice+'</div><p>'+solo+'</p>'+(d.notes?'<p><strong>Ton petit rappel personnel :</strong> '+escapeHtml(d.notes)+'</p>':'')+'<p class="small">Ce parcours est indicatif : les heures sont des repères, pas des obligations. Adapte-le à l’appétit, au sommeil, à l’humeur et aux besoins de ton enfant, ainsi qu’aux consignes de sécurité.</p>';
+ $('flightPlan').innerHTML=html;
+ // Le parcours complet apparaît aussi immédiatement sous le bouton du formulaire.
+ $('profileResult').innerHTML=html;
+ $('profileResult').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('build').addEventListener('click',buildPlan);$('buildAgain').addEventListener('click',buildPlan);
+const allBoxes=[...document.querySelectorAll('#checks input')];
+function update(){let n=allBoxes.filter(b=>b.checked).length;$('bar').style.width=(n/allBoxes.length*100)+'%';$('count').textContent=n+' élément'+(n>1?'s':'')+' sur '+allBoxes.length+' prêt'+(n>1?'s':'');}
+allBoxes.forEach(b=>b.addEventListener('change',update));
+$('reset').addEventListener('click',()=>{allBoxes.forEach(b=>b.checked=false);update()});update();
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}</script>
+</body></html>
